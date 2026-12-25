@@ -53,18 +53,6 @@
 
 ---
 
-### Tech Stack
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,ts,docker,linux,git,postgres,redis,github,vscode&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,ts,docker,linux,git,postgres,redis,github,vscode&theme=light&perline=12" />
-    <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,go,ts,docker,linux,git,postgres,redis,github,vscode&perline=12" alt="Tech Stack" />
-  </picture>
-</p>
-
----
-
 ### GitHub Analytics
 
 <p align="center">
